@@ -1,4 +1,3 @@
-```javascript
 document.addEventListener("DOMContentLoaded", function () {
     console.log("Thank you page loaded successfully.");
 
@@ -10,4 +9,3 @@ document.addEventListener("DOMContentLoaded", function () {
         });
     }
 });
-```
